@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anjali Rani | Data Analyst Portfolio</title>
+  <style>
+    :root {
+      --primary: #0284c7;
+      --primary-dark: #0369a1;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --badge-bg: #e0f2fe;
+      --badge-text: #0369a1;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Roboto, Arial, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.6; }
+    a { color: var(--primary); text-decoration: none; }
+    header { background: linear-gradient(135deg, #0f172a 0%, #0369a1 100%); color: #fff; padding: 60px 20px; text-align: center; }
+    .avatar { width: 84px; height: 84px; border-radius: 50%; background: #38bdf8; color: #0f172a; font-size: 30px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; box-shadow: 0 8px 20px rgba(0,0,0,0.25); }
+    header h1 { font-size: 34px; letter-spacing: 1px; margin-bottom: 6px; }
+    header p.subtitle { font-size: 16px; color: #bae6fd; margin-bottom: 18px; }
+    .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 14px; }
+    .links a { background: rgba(255,255,255,0.14); color: #fff; padding: 8px 16px; border-radius: 20px; font-size: 13.5px; border: 1px solid rgba(255,255,255,0.25); transition: 0.2s; }
+    .links a:hover { background: #fff; color: #0f172a; }
+    .container { max-width: 980px; margin: 0 auto; padding: 36px 20px; }
+    section { margin-bottom: 42px; }
+    h2.sec-title { font-size: 20px; text-transform: uppercase; letter-spacing: 1px; color: var(--primary-dark); border-bottom: 2px solid var(--border); padding-bottom: 8px; margin-bottom: 20px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 22px; box-shadow: 0 2px 8px rgba(15,23,42,0.04); margin-bottom: 16px; }
+    .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+    .skill-group h3 { font-size: 15px; margin-bottom: 10px; color: var(--text); }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag { background: var(--badge-bg); color: var(--badge-text); padding: 5px 11px; border-radius: 6px; font-size: 12.5px; font-weight: 600; }
+    .proj-header { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+    .proj-title { font-size: 18px; font-weight: 700; color: var(--text); }
+    .proj-year { background: #f1f5f9; color: var(--muted); padding: 3px 10px; border-radius: 12px; font-size: 12px; font-weight: 600; }
+    .proj-tech { font-size: 13px; color: var(--primary-dark); font-weight: 600; margin-bottom: 10px; }
+    ul.bullets { padding-left: 18px; color: var(--muted); font-size: 14.5px; }
+    ul.bullets li { margin-bottom: 6px; }
+    .btn-walkthrough { margin-top: 12px; background: var(--primary); color: #fff; border: none; padding: 8px 14px; border-radius: 6px; font-size: 13px; font-weight: 600; cursor: pointer; }
+    .btn-walkthrough:hover { background: var(--primary-dark); }
+    .walkthrough-box { display: none; margin-top: 12px; background: #f0f9ff; border-left: 4px solid var(--primary); padding: 12px 14px; border-radius: 6px; font-size: 13.5px; color: #0c4a6e; }
+    .exp-row { display: flex; justify-content: space-between; flex-wrap: wrap; margin-bottom: 4px; }
+    .exp-role { font-weight: 700; font-size: 16px; }
+    .exp-org { color: var(--primary-dark); font-weight: 600; font-size: 14px; margin-bottom: 8px; }
+    .cert-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+    .cert-item { background: #fff; border: 1px solid var(--border); border-left: 4px solid var(--primary); padding: 14px 16px; border-radius: 8px; }
+    .cert-item h4 { font-size: 14.5px; margin-bottom: 4px; }
+    .cert-item p { font-size: 13px; color: var(--muted); }
+    footer { text-align: center; padding: 24px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--border); }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="avatar">AR</div>
+  <h1>ANJALI RANI</h1>
+  <p class="subtitle">Aspiring Data Analyst | Python, SQL & Exploratory Data Analysis (EDA)</p>
+  <p style="font-size: 14px; color: #e0f2fe;">B.Tech CSE Undergraduate (2027 Batch) • NSIT, Patna, Bihar</p>
+  <div class="links">
+    <a href="mailto:anjaliranipali@gmail.com">anjaliranipali@gmail.com</a>
+    <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+    <a href="https://github.com" target="_blank">GitHub</a>
+  </div>
+</header>
+
+<div class="container">
+  <section>
+    <h2 class="sec-title">About Me</h2>
+    <div class="card">
+      <p style="color: var(--muted); font-size: 15px;">
+        Analytical Computer Science Engineering undergraduate (2027 batch) specializing in <strong>Data Analytics with Python</strong>. Skilled in data cleaning, exploratory data analysis (EDA), statistical visualization, KPI reporting, and relational databases using <strong>Python, NumPy, Pandas, Matplotlib, Scikit-learn, MS Excel, and MySQL</strong>. Passionate about transforming raw datasets into actionable business insights.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec-title">Technical Skills</h2>
+    <div class="skills-grid">
+      <div class="card skill-group">
+        <h3>Data Analysis & Python</h3>
+        <div class="tags">
+          <span class="tag">Python</span><span class="tag">NumPy</span><span class="tag">Pandas</span>
+          <span class="tag">Matplotlib</span><span class="tag">Scikit-learn</span><span class="tag">EDA</span><span class="tag">Data Cleaning</span>
+        </div>
+      </div>
+      <div class="card skill-group">
+        <h3>Database & BI Tools</h3>
+        <div class="tags">
+          <span class="tag">MySQL</span><span class="tag">SQL Queries</span><span class="tag">MS Excel</span>
+          <span class="tag">Pivot Tables</span><span class="tag">VLOOKUP</span><span class="tag">Jupyter Notebook</span><span class="tag">Google Colab</span>
+        </div>
+      </div>
+      <div class="card skill-group">
+        <h3>Predictive & Emerging Tech</h3>
+        <div class="tags">
+          <span class="tag">Predictive Modeling</span><span class="tag">OpenCV</span><span class="tag">TensorFlow / Keras</span>
+          <span class="tag">Generative AI</span><span class="tag">AR / VR</span>
+        </div>
+      </div>
+      <div class="card skill-group">
+        <h3>Core Fundamentals</h3>
+        <div class="tags">
+          <span class="tag">DBMS</span><span class="tag">DSA</span><span class="tag">OOPS</span>
+          <span class="tag">Log & Threat Analysis</span><span class="tag">Git / GitHub</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec-title">Data Analytics & Python Projects</h2>
+
+    <div class="card">
+      <div class="proj-header">
+        <div class="proj-title">Retail Sales & Customer Insights EDA</div>
+        <span class="proj-year">2026</span>
+      </div>
+      <div class="proj-tech">Python • Pandas • NumPy • Matplotlib • MS Excel</div>
+      <ul class="bullets">
+        <li>Cleaned and preprocessed 10,000+ retail transaction records by handling missing values, duplicates, and outliers using Pandas.</li>
+        <li>Created 8+ Matplotlib visualizations to uncover top-performing product categories and seasonal revenue trends, identifying 15% growth opportunities.</li>
+      </ul>
+      <button class="btn-walkthrough" onclick="toggleBox('wt1')">View 60-Sec Interview Walkthrough</button>
+      <div class="walkthrough-box" id="wt1">
+        <strong>1. Data Cleaning:</strong> Removed duplicate rows, separated negative-quantity returned orders so revenue wouldn't distort, and standardized date columns.<br>
+        <strong>2. Key Pattern:</strong> Top 2 categories drove ~60% of revenue, with clear weekend and festive spikes.<br>
+        <strong>3. Recommendation:</strong> Prioritize inventory for top categories before peak weekends and launch loyalty offers for repeat buyers.
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="proj-header">
+        <div class="proj-title">Real-Time Image Classification & Data Pipeline</div>
+        <span class="proj-year">2025</span>
+      </div>
+      <div class="proj-tech">Python • NumPy • Pandas • OpenCV • TensorFlow</div>
+      <ul class="bullets">
+        <li>Preprocessed and structured 3,500+ multi-class image arrays using NumPy and OpenCV for supervised predictive classification.</li>
+        <li>Achieved 94% validation accuracy while optimizing frame-level inference latency for real-time video streams.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="proj-header">
+        <div class="proj-title">Hospital Resource & Bed Allocation Analytics</div>
+        <span class="proj-year">2025</span>
+      </div>
+      <div class="proj-tech">Python • Pandas • Data Structures</div>
+      <ul class="bullets">
+        <li>Designed a data-driven allocation workflow to track bed occupancy across 500+ simulated patient records (VIP, Isolation, Normal).</li>
+        <li>Reduced patient wait-time bottlenecks by 30% using priority-based queue sorting and real-time waitlist tracking.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec-title">Experience & Training</h2>
+    <div class="card">
+      <div class="exp-row">
+        <span class="exp-role">Cybersecurity & Log Analysis Intern</span>
+        <span class="proj-year">2026 – Present</span>
+      </div>
+      <div class="exp-org">Internshala Trainings</div>
+      <ul class="bullets">
+        <li>Analyzed 1,000+ network traffic logs and security alerts to identify anomaly patterns and potential system vulnerabilities.</li>
+• 
+Analyzed 1,000+ network traffic logs and security alerts to identify anomaly patterns and potential system vulnerabilities.
+• 
+Conducted structured risk assessment and data-driven vulnerability reporting across hands-on security lab environments.
+Technical Web & Database Trainee
+June 2025
+
+NIELIT
+• Built foundational understanding of relational data structures, form data validation, and SQL database connectivity.
+• Completed structured technical modules and hands-on lab assignments with 100% on-time evaluation.
+Education & Certifications
+
+
+B.Tech – Computer Science and Engineering
+2023 – 2027
+Netaji Subhas Institute of Technology (NSIT), Patna • Current CGPA: 8.04 / 10.0
+Class XII (RLSY College, Paliganj, 2023): 74.6% • Class X (VVIP School, Aurangabad, 2021): 69.4%
+Augmented & Virtual Reality (AR/VR) Workshop
+YISL, IIT Patna (U.S. Dept. of State & IUSSTF) • Sep 2026
+Getting Started with Generative AI
+IBM SkillsBuild • 2026
+Data Structures and Algorithms (DSA)
+NPTEL • 2025
+Soft Skills & Professional Communication
+NPTEL • 2025
+© 2026 Anjali Rani • Built for Data Analytics & Python Roles
+function toggleBox(id) {
+const el = document.getElementById(id);
+el.style.display = (el.style.display === 'block') ? 'none' : 'block';
+}
