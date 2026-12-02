@@ -7,7 +7,6 @@
   <style>
     :root {
       --bg: #0b1120;
-      --surface: #111827;
       --card: #1e293b;
       --border: #334155;
       --primary: #38bdf8;
@@ -18,94 +17,85 @@
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
     body { background: var(--bg); color: var(--text); line-height: 1.6; }
     a { text-decoration: none; color: inherit; }
-    
-    /* Navbar */
+
     nav {
       position: sticky; top: 0; z-index: 100;
-      background: rgba(11, 17, 32, 0.9); backdrop-filter: blur(10px);
+      background: rgba(11, 17, 32, 0.92); backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
       padding: 14px 5%; display: flex; justify-content: space-between; align-items: center;
     }
-    .logo { font-weight: 800; font-size: 1.2rem; color: var(--primary); letter-spacing: 1px; }
-    .nav-links { display: flex; gap: 20px; font-size: 0.9rem; color: var(--muted); }
+    .logo { font-weight: 800; font-size: 1.2rem; color: var(--primary); }
+    .nav-links { display: flex; gap: 18px; font-size: 0.9rem; color: var(--muted); }
     .nav-links a:hover { color: var(--primary); }
 
-    /* Hero */
     header {
       background: radial-gradient(circle at top, #1e3a8a 0%, var(--bg) 75%);
-      text-align: center; padding: 65px 20px 55px; border-bottom: 1px solid var(--border);
+      text-align: center; padding: 60px 20px 50px; border-bottom: 1px solid var(--border);
     }
     .status-badge {
       display: inline-block; background: rgba(16, 185, 129, 0.15); color: #34d399;
       border: 1px solid rgba(16, 185, 129, 0.4); padding: 6px 14px; border-radius: 999px;
-      font-size: 0.85rem; font-weight: 600; margin-bottom: 18px;
+      font-size: 0.85rem; font-weight: 600; margin-bottom: 16px;
     }
-    header h1 { font-size: 2.5rem; font-weight: 800; letter-spacing: 0.5px; margin-bottom: 10px; }
-    .subtitle { font-size: 1.1rem; color: var(--primary); font-weight: 600; margin-bottom: 8px; }
-    .edu-line { color: var(--muted); font-size: 0.95rem; margin-bottom: 26px; }
-    .hero-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    header h1 { font-size: 2.4rem; font-weight: 800; margin-bottom: 8px; }
+    .subtitle { font-size: 1.05rem; color: var(--primary); font-weight: 600; margin-bottom: 8px; }
+    .edu-line { color: var(--muted); font-size: 0.95rem; margin-bottom: 24px; }
+    .hero-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
     .btn {
-      padding: 10px 18px; border-radius: 8px; font-weight: 600; font-size: 0.9rem;
+      padding: 10px 16px; border-radius: 8px; font-weight: 600; font-size: 0.88rem;
       border: 1px solid var(--border); background: var(--card); color: var(--text);
       transition: 0.2s; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
     }
     .btn:hover { border-color: var(--primary); transform: translateY(-2px); }
     .btn-primary { background: var(--primary); color: #0f172a; border: none; }
-    .btn-primary:hover { background: #7dd3fc; }
 
-    /* Container & Sections */
-    .container { max-width: 960px; margin: 0 auto; padding: 40px 20px; }
-    section { margin-bottom: 50px; }
+    .container { max-width: 960px; margin: 0 auto; padding: 35px 20px; }
+    section { margin-bottom: 45px; }
     h2 {
-      font-size: 1.4rem; text-transform: uppercase; letter-spacing: 1px; color: var(--primary);
-      border-bottom: 1px solid var(--border); padding-bottom: 10px; margin-bottom: 22px;
+      font-size: 1.3rem; text-transform: uppercase; letter-spacing: 1px; color: var(--primary);
+      border-bottom: 1px solid var(--border); padding-bottom: 8px; margin-bottom: 20px;
     }
 
-    /* Cards & Grids */
     .card {
       background: var(--card); border: 1px solid var(--border); border-radius: 12px;
-      padding: 22px; margin-bottom: 18px; transition: 0.2s;
+      padding: 20px; margin-bottom: 16px;
     }
-    .card:hover { border-color: #475569; }
-    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 16px; }
 
-    /* Skills */
-    .skill-group h3 { font-size: 1.05rem; margin-bottom: 12px; color: #e2e8f0; }
+    .skill-group h3 { font-size: 1rem; margin-bottom: 10px; color: #e2e8f0; }
     .tags { display: flex; flex-wrap: wrap; gap: 8px; }
     .tag {
       background: rgba(56, 189, 248, 0.12); color: #7dd3fc; border: 1px solid rgba(56, 189, 248, 0.25);
-      padding: 5px 12px; border-radius: 6px; font-size: 0.85rem; font-weight: 500;
+      padding: 4px 10px; border-radius: 6px; font-size: 0.82rem; font-weight: 500;
     }
 
-    /* Projects */
-    .proj-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 8px; }
-    .proj-title { font-size: 1.2rem; font-weight: 700; color: #fff; }
+    .proj-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 6px; }
+    .proj-title { font-size: 1.15rem; font-weight: 700; color: #fff; }
     .year-badge {
       background: #0f172a; color: var(--muted); border: 1px solid var(--border);
-      padding: 3px 10px; border-radius: 6px; font-size: 0.8rem; font-weight: 600; white-space: nowrap;
+      padding: 2px 10px; border-radius: 6px; font-size: 0.78rem; font-weight: 600;
     }
-    .tech-line { color: var(--primary); font-size: 0.88rem; font-weight: 600; margin-bottom: 12px; }
-    .card ul { padding-left: 20px; color: #cbd5e1; font-size: 0.95rem; margin-bottom: 16px; }
+    .tech-line { color: var(--primary); font-size: 0.85rem; font-weight: 600; margin-bottom: 10px; }
+    .card ul { padding-left: 18px; color: #cbd5e1; font-size: 0.92rem; margin-bottom: 14px; }
     .card ul li { margin-bottom: 6px; }
-    .proj-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .proj-actions { display: flex; flex-wrap: wrap; gap: 8px; }
     .walkthrough-box {
-      display: none; margin-top: 15px; padding: 15px; background: #0f172a;
-      border-left: 3px solid var(--accent); border-radius: 6px; font-size: 0.9rem; color: #cbd5e1;
+      display: none; margin-top: 14px; padding: 14px; background: #0f172a;
+      border-left: 3px solid var(--accent); border-radius: 6px; font-size: 0.88rem; color: #cbd5e1;
     }
-    .walkthrough-box p { margin-bottom: 8px; }
+    .walkthrough-box p { margin-bottom: 6px; }
 
-    /* Experience & Education */
-    .role-org { color: var(--accent); font-weight: 600; font-size: 0.95rem; margin-bottom: 10px; }
+    .role-org { color: var(--accent); font-weight: 600; font-size: 0.92rem; margin-bottom: 8px; }
     .cert-list { list-style: none; padding: 0; }
     .cert-list li {
       padding: 10px 0; border-bottom: 1px solid var(--border); display: flex;
-      justify-content: space-between; flex-wrap: wrap; gap: 8px; font-size: 0.95rem;
+      justify-content: space-between; flex-wrap: wrap; gap: 8px; font-size: 0.92rem;
     }
     .cert-list li:last-child { border-bottom: none; }
 
     footer {
-      text-align: center; padding: 30px 20px; border-top: 1px solid var(--border);
-      color: var(--muted); font-size: 0.9rem;
+      text-align: center; padding: 25px 20px; border-top: 1px solid var(--border);
+      color: var(--muted); font-size: 0.88rem;
     }
   </style>
 </head>
@@ -122,12 +112,12 @@
   </nav>
 
   <header>
-    <div class="status-badge">🟢 Open to Data Analyst & Cybersecurity Internships (2027 Batch)</div>
+    <div class="status-badge">🟢 Open to Data Analyst & Cybersecurity Roles (2027 Batch)</div>
     <h1>ANJALI RANI</h1>
     <div class="subtitle">Data Analyst & Cybersecurity Enthusiast | Python, SQL & Threat Analytics</div>
     <div class="edu-line">B.Tech CSE Undergraduate • NSIT, Patna, Bihar • CGPA: 8.04 / 10.0</div>
     <div class="hero-btns">
-      <a href="mailto:anjaliranipali@gmail.com" class="btn btn-primary">✉️ anjaliranipali@gmail.com</a>
+      <a href="mailto:anjaliranipali@gmail.com" class="btn btn-primary">✉️ Email Me</a>
       <a href="https://linkedin.com" target="_blank" class="btn">💼 LinkedIn</a>
       <a href="https://github.com" target="_blank" class="btn">💻 GitHub</a>
       <a href="https://github.io" target="_blank" class="btn">🛡️ Live LogSentinel</a>
@@ -136,17 +126,15 @@
 
   <div class="container">
 
-    <!-- About -->
     <section id="about">
       <h2>About Me</h2>
       <div class="card">
-        <p style="color: #cbd5e1;">
-          Analytical Computer Science Engineering undergraduate (2027 batch) specializing in <strong>Data Analytics with Python</strong> and <strong>Security Log Analysis</strong>. Skilled in data cleaning, exploratory data analysis (EDA), anomaly detection, KPI reporting, and relational databases using <strong>Python, NumPy, Pandas, Matplotlib, Scikit-learn, MS Excel, and MySQL</strong>. Passionate about transforming raw datasets and system logs into actionable insights.
+        <p style="color: #cbd5e1; font-size: 0.95rem;">
+          Analytical Computer Science Engineering undergraduate (2027 batch) specializing in <strong>Data Analytics with Python</strong> and <strong>Security Log Analysis</strong>. Skilled in data cleaning, exploratory data analysis (EDA), anomaly detection, KPI reporting, and relational databases using <strong>Python, NumPy, Pandas, Matplotlib, Scikit-learn, MS Excel, and MySQL</strong>.
         </p>
       </div>
     </section>
 
-    <!-- Skills -->
     <section id="skills">
       <h2>Technical Skills</h2>
       <div class="grid-2">
@@ -155,23 +143,20 @@
           <div class="tags">
             <span class="tag">Python</span><span class="tag">NumPy</span><span class="tag">Pandas</span>
             <span class="tag">Matplotlib</span><span class="tag">Scikit-learn</span><span class="tag">EDA</span>
-            <span class="tag">Data Cleaning</span>
           </div>
         </div>
         <div class="card skill-group">
           <h3>🗄️ Database & BI Tools</h3>
           <div class="tags">
             <span class="tag">MySQL</span><span class="tag">SQL Queries</span><span class="tag">MS Excel</span>
-            <span class="tag">Pivot Tables</span><span class="tag">VLOOKUP</span><span class="tag">Jupyter Notebook</span>
-            <span class="tag">Google Colab</span>
+            <span class="tag">Pivot Tables</span><span class="tag">VLOOKUP</span><span class="tag">Jupyter</span>
           </div>
         </div>
         <div class="card skill-group">
           <h3>🛡️ Cybersecurity & AI/CV</h3>
           <div class="tags">
             <span class="tag">Log & Threat Analysis</span><span class="tag">Regex Parsing</span>
-            <span class="tag">OpenCV</span><span class="tag">TensorFlow / Keras</span>
-            <span class="tag">Generative AI</span><span class="tag">AR / VR</span>
+            <span class="tag">OpenCV</span><span class="tag">TensorFlow / Keras</span><span class="tag">GenAI</span>
           </div>
         </div>
         <div class="card skill-group">
@@ -184,20 +169,18 @@
       </div>
     </section>
 
-    <!-- Projects -->
     <section id="projects">
       <h2>Featured Projects</h2>
 
-      <!-- Project 1: LogSentinel -->
       <div class="card">
         <div class="proj-header">
           <div class="proj-title">🛡️ LogSentinel: Brute-Force & Threat Log Analyzer</div>
           <span class="year-badge">2026</span>
         </div>
-        <div class="tech-line">JavaScript • Regex • Chart.js • Cybersecurity Log Analytics</div>
+        <div class="tech-line">JavaScript • Regex • Chart.js • Cybersecurity Analytics</div>
         <ul>
-          <li>Built a browser-based security dashboard that parses SSH <code>auth.log</code> and Apache/Nginx server logs to detect brute-force login attacks in real time.</li>
-          <li>Implemented configurable threshold rules, automated IP threat flagging, and interactive visualizations for top attacking IPs and targeted usernames.</li>
+          <li>Built a client-side security dashboard that parses SSH <code>auth.log</code> and Apache/Nginx server logs to detect brute-force attacks in real time.</li>
+          <li>Implemented configurable threshold rules, automated IP threat flagging, and visual charts for attacking IPs and targeted usernames.</li>
         </ul>
         <div class="proj-actions">
           <a href="https://github.io" target="_blank" class="btn btn-primary">🌐 Live Demo</a>
@@ -205,3 +188,18 @@
           <button class="btn" onclick="toggleBox('wt-log')">🎤 60-Sec Walkthrough</button>
         </div>
         <div id="wt-log" class="walkthrough-box">
+          <p><strong>1. Problem:</strong> Manually scanning thousands of failed login lines delays incident response.</p>
+          <p><strong>2. Solution:</strong> Used browser-side Regex parsing so sensitive log files stay private while instantly flagging malicious IPs.</p>
+          <p><strong>3. Impact:</strong> Reduced brute-force attack identification time to seconds.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="proj-header">
+          <div class="proj-title">📈 Retail Sales & Customer Insights EDA</div>
+          <span class="year-badge">2026</span>
+        </div>
+        <div class="tech-line">Python • Pandas • NumPy • Matplotlib • MS Excel</div>
+        <ul>
+          <li>Cleaned and preprocessed 10,000+ retail transaction records by handling missing values, duplicates, and outliers using Pandas.</li>
+          
