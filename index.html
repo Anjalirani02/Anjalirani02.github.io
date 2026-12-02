@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Anjali Rani | Data Analyst & Cybersecurity Portfolio</title>
+  <title>Anjali Rani | Data Analyst & AI/ML Portfolio</title>
   <style>
     :root {
       --bg: #0b1120;
@@ -42,7 +42,7 @@
     .edu-line { color: var(--muted); font-size: 0.95rem; margin-bottom: 24px; }
     .hero-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
     .btn {
-      padding: 10px 16px; border-radius: 8px; font-weight: 600; font-size: 0.88rem;
+      padding: 10px 16px; border-radius: 8px; font-weight: 600; font-size: 0.85rem;
       border: 1px solid var(--border); background: var(--card); color: var(--text);
       transition: 0.2s; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
     }
@@ -94,9 +94,10 @@
     .cert-list li:last-child { border-bottom: none; }
 
     footer {
-      text-align: center; padding: 25px 20px; border-top: 1px solid var(--border);
-      color: var(--muted); font-size: 0.88rem;
+      text-align: center; padding: 30px 20px; border-top: 1px solid var(--border);
+      color: var(--muted); font-size: 0.9rem;
     }
+    .footer-links { display: flex; justify-content: center; gap: 14px; margin-bottom: 12px; flex-wrap: wrap; }
   </style>
 </head>
 <body>
@@ -112,15 +113,14 @@
   </nav>
 
   <header>
-    <div class="status-badge">🟢 Open to Data Analyst & Cybersecurity Roles (2027 Batch)</div>
+    <div class="status-badge">🟢 Open to Data Analyst & AI / ML Roles (2027 Batch)</div>
     <h1>ANJALI RANI</h1>
-    <div class="subtitle">Data Analyst & Cybersecurity Enthusiast | Python, SQL & Threat Analytics</div>
+    <div class="subtitle">Data Analyst & AI / ML Enthusiast | Python, SQL & Exploratory Data Analysis</div>
     <div class="edu-line">B.Tech CSE Undergraduate • NSIT, Patna, Bihar • CGPA: 8.04 / 10.0</div>
     <div class="hero-btns">
-      <a href="mailto:anjaliranipali@gmail.com" class="btn btn-primary">✉️ Email Me</a>
-      <a href="https://linkedin.com" target="_blank" class="btn">💼 LinkedIn</a>
-      <a href="https://github.com" target="_blank" class="btn">💻 GitHub</a>
-      <a href="https://github.io" target="_blank" class="btn">🛡️ Live LogSentinel</a>
+      <a href="mailto:anjaliranipali@gmail.com" class="btn btn-primary">✉️ anjaliranipali@gmail.com</a>
+      <a href="https://linkedin.com" target="_blank" class="btn">💼 linkedin.com/in/AnjaliRani22</a>
+      <a href="https://github.com" target="_blank" class="btn">💻 https://github.com</a>
     </div>
   </header>
 
@@ -130,7 +130,7 @@
       <h2>About Me</h2>
       <div class="card">
         <p style="color: #cbd5e1; font-size: 0.95rem;">
-          Analytical Computer Science Engineering undergraduate (2027 batch) specializing in <strong>Data Analytics with Python</strong> and <strong>Security Log Analysis</strong>. Skilled in data cleaning, exploratory data analysis (EDA), anomaly detection, KPI reporting, and relational databases using <strong>Python, NumPy, Pandas, Matplotlib, Scikit-learn, MS Excel, and MySQL</strong>.
+          Analytical Computer Science Engineering undergraduate (2027 batch) specializing in <strong>Data Analytics with Python</strong> and <strong>Artificial Intelligence / Machine Learning (AI / ML)</strong>. Skilled in data cleaning, exploratory data analysis (EDA), computer vision, predictive modeling, and relational databases using <strong>Python, NumPy, Pandas, Matplotlib, Scikit-learn, TensorFlow, OpenCV, MS Excel, and MySQL</strong>.
         </p>
       </div>
     </section>
@@ -146,17 +146,17 @@
           </div>
         </div>
         <div class="card skill-group">
+          <h3>🤖 AI / ML & Computer Vision</h3>
+          <div class="tags">
+            <span class="tag">Machine Learning</span><span class="tag">TensorFlow / Keras</span>
+            <span class="tag">OpenCV</span><span class="tag">Predictive Modeling</span><span class="tag">Generative AI</span>
+          </div>
+        </div>
+        <div class="card skill-group">
           <h3>🗄️ Database & BI Tools</h3>
           <div class="tags">
             <span class="tag">MySQL</span><span class="tag">SQL Queries</span><span class="tag">MS Excel</span>
             <span class="tag">Pivot Tables</span><span class="tag">VLOOKUP</span><span class="tag">Jupyter</span>
-          </div>
-        </div>
-        <div class="card skill-group">
-          <h3>🛡️ Cybersecurity & AI/CV</h3>
-          <div class="tags">
-            <span class="tag">Log & Threat Analysis</span><span class="tag">Regex Parsing</span>
-            <span class="tag">OpenCV</span><span class="tag">TensorFlow / Keras</span><span class="tag">GenAI</span>
           </div>
         </div>
         <div class="card skill-group">
@@ -172,28 +172,7 @@
     <section id="projects">
       <h2>Featured Projects</h2>
 
-      <div class="card">
-        <div class="proj-header">
-          <div class="proj-title">🛡️ LogSentinel: Brute-Force & Threat Log Analyzer</div>
-          <span class="year-badge">2026</span>
-        </div>
-        <div class="tech-line">JavaScript • Regex • Chart.js • Cybersecurity Analytics</div>
-        <ul>
-          <li>Built a client-side security dashboard that parses SSH <code>auth.log</code> and Apache/Nginx server logs to detect brute-force attacks in real time.</li>
-          <li>Implemented configurable threshold rules, automated IP threat flagging, and visual charts for attacking IPs and targeted usernames.</li>
-        </ul>
-        <div class="proj-actions">
-          <a href="https://github.io" target="_blank" class="btn btn-primary">🌐 Live Demo</a>
-          <a href="https://github.com/LogSentinel-Threat-Analyzer" target="_blank" class="btn">💻 GitHub Code</a>
-          <button class="btn" onclick="toggleBox('wt-log')">🎤 60-Sec Walkthrough</button>
-        </div>
-        <div id="wt-log" class="walkthrough-box">
-          <p><strong>1. Problem:</strong> Manually scanning thousands of failed login lines delays incident response.</p>
-          <p><strong>2. Solution:</strong> Used browser-side Regex parsing so sensitive log files stay private while instantly flagging malicious IPs.</p>
-          <p><strong>3. Impact:</strong> Reduced brute-force attack identification time to seconds.</p>
-        </div>
-      </div>
-
+      <!-- Project 1: Retail Sales EDA -->
       <div class="card">
         <div class="proj-header">
           <div class="proj-title">📈 Retail Sales & Customer Insights EDA</div>
@@ -202,4 +181,79 @@
         <div class="tech-line">Python • Pandas • NumPy • Matplotlib • MS Excel</div>
         <ul>
           <li>Cleaned and preprocessed 10,000+ retail transaction records by handling missing values, duplicates, and outliers using Pandas.</li>
-          
+          <li>Created 8+ Matplotlib visualizations to uncover top-performing product categories and seasonal revenue trends, identifying 15% growth opportunities.</li>
+        </ul>
+        <div class="proj-actions">
+          <button class="btn" onclick="toggleBox('wt-retail')">🎤 60-Sec Walkthrough</button>
+        </div>
+        <div id="wt-retail" class="walkthrough-box">
+          <p><strong>1. Data Cleaning:</strong> Removed duplicates and separated negative-quantity returns so revenue wouldn't distort.</p>
+          <p><strong>2. Key Pattern:</strong> Top 2 categories drove ~60% of revenue with clear weekend spikes.</p>
+          <p><strong>3. Recommendation:</strong> Prioritized inventory before peak weekends and launched loyalty offers.</p>
+        </div>
+      </div>
+
+      <!-- Project 2: Face Mask Detection -->
+      <div class="card">
+        <div class="proj-header">
+          <div class="proj-title">😷 Real-Time Face Mask Detection & Image Classification</div>
+          <span class="year-badge">2025</span>
+        </div>
+        <div class="tech-line">Python • NumPy • OpenCV • TensorFlow / Keras</div>
+        <ul>
+          <li>Preprocessed and structured 3,500+ multi-class image arrays using NumPy and OpenCV for supervised predictive classification.</li>
+          • 
+Achieved 94% validation accuracy while optimizing frame-level inference latency for real-time webcam video streams.
+💻 GitHub Code
+
+🖐️ Gesture-AI: Real-Time Hand Tracking & Recognition
+2025
+
+Python • OpenCV • Computer Vision • AI
+• Built a real-time computer vision system that detects hand landmarks and recognizes custom hand gestures through live webcam input.
+• Designed modular gesture logic for contactless human-computer interaction with low-latency frame processing.
+💻 GitHub Code
+
+🛡️ LogSentinel: Automated Brute-Force & Threat Log Analyzer
+2026
+
+JavaScript • Regex • Chart.js • Anomaly Detection
+• Built a browser-based log analytics dashboard that parses SSH and server logs to detect brute-force login anomalies in real time.
+• Implemented automated IP flagging and visual charts for attacking IPs and targeted usernames.
+🌐 Live Demo
+💻 GitHub Code
+
+Experience & Training
+
+
+Cybersecurity & Log Analysis Intern
+2026 – Present
+
+Internshala Trainings
+• Analyzed 1,000+ network traffic logs and security alerts to identify anomaly patterns and potential system vulnerabilities.
+• Conducted structured risk assessment and data-driven reporting across hands-on lab environments.
+Technical Web & Database Trainee
+June 2025
+
+NIELIT
+• Built foundational understanding of relational data structures, form data validation, and SQL database connectivity.
+• Completed structured technical modules and hands-on lab assignments with 100% on-time evaluation.
+Education & Certifications
+
+
+B.Tech – Computer Science and Engineering (2023–2027)
+NSIT, Patna
+Current CGPA: 8.04 / 10.0
+Class XII (RLSY College, Paliganj, 2023): 74.6% • Class X (VVIP School, Aurangabad, 2021): 69.4%
+🏆 Certifications & Workshops
+• Augmented & Virtual Reality (AR/VR) Workshop — YISL, IIT PatnaSep 2026
+• Getting Started with Generative AI — IBM SkillsBuild2026
+• Data Structures and Algorithms (DSA) — NPTEL2025
+• Soft Skills & Professional Communication — NPTEL2025
+✉️ anjaliranipali@gmail.com
+💼 LinkedIn
+© 2026 Anjali Rani • Built for Data Analytics & AI / ML Roles
+function toggleBox(id) {
+const el = document.getElementById(id);
+el.style.display = (el.style.display === 'block') ? 'none' : 'block';
+}
